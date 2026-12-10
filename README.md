@@ -27,7 +27,7 @@ Müşterilerin kartvizit ve baskı işleri için renk seçmesini kolaylaştıran
     enFazla: 15                        // en fazla seçim sayısı
   };
 </script>
-<script src="https://cdn.jsdelivr.net/gh/msarikayapro/kartvizitsepeti-renk-araci@1.0.0/dist/ksr.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/msarikayapro/kartvizitsepeti-renk-araci@1.0.1/dist/ksr.min.js" defer></script>
 ```
 
 Araç, sayfadaki `[data-renk-araci]` (ya da `.stil-ks-renk-yer`) öğesinin yerine yerleşir. Farklı bir öğe için `KSR_AYAR.secici` verin.
