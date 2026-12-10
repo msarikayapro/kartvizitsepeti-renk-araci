@@ -1,4 +1,4 @@
-/*! Kartvizit Sepeti Renk Aracı v1 · MIT Lisansı · kartvizitsepeti.com.tr */
+/*! Kartvizit Sepeti Renk Aracı v1.0.1 · MIT Lisansı · kartvizitsepeti.com.tr */
 (function(){
 var A=window.KSR_AYAR||{},K='ksr-v1',WA=A.whatsapp||'905510208951',MAX=A.enFazla||15,FIRMA=A.firma||'Kartvizit Sepeti',ALT=A.altBilgi||'kartvizitsepeti.com.tr · WhatsApp 0 551 020 89 51';
 function ready(f){document.readyState!='loading'?f():document.addEventListener('DOMContentLoaded',f)}

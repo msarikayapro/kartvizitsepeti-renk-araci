@@ -1,5 +1,6 @@
 .ksr{--o:#F28F1D;--d:#1e2023;font-size:14px;color:#2f3135;margin:8px 0 28px;text-align:left}
 .ksr *{box-sizing:border-box}
+.ksr b,.ksr i,.ksr small,.ksr strong{color:inherit}
 .ksr button{font:inherit;cursor:pointer}
 .ksr-sek{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
 .ksr-sek button,.ksr-chip button{border:1px solid #ddd;background:#fff;border-radius:999px;padding:8px 16px;color:#2f3135}
